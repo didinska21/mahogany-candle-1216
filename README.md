@@ -6,3 +6,5 @@
 
 A make.fun competition entry. `main.py` (Python standard library only)
 writes the entry text to `/output/entry.txt`.
+
+Run: `python3 main.py` — no dependencies, no network.
